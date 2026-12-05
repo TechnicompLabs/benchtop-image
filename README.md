@@ -1,5 +1,7 @@
 # benchtop-image
 
+**Retired in December 2026.** Technicomp Benchtop Linux is installed with Agama's installation medium ([benchtop-installer](https://github.com/TechnicompLabs/benchtop-installer)). This self-installing image and its installer, tik, are no longer built; the repository is kept for reference, and what follows describes the image as it last was.
+
 The OS **disk image** for Technicomp Benchtop Linux (immutable, Tumbleweed-based),
 built on OBS from this repo via scmsync. Forked from openSUSE Aeon's kiwi image
 description, retargeted to `patterns-tc-benchtop-base`. The OBS projects build
